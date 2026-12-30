@@ -23,6 +23,14 @@ Note: This is a sample dataset created for academic analysis to demonstrate busi
 - Biryani is the top category with 24% share, followed by North Indian (19%) and Pizza (15%).
 - Bengaluru contributes the highest order share at 22%, followed by Mumbai (18%) and Delhi NCR (17%).
 
+## Charts
+
+![Monthly orders growth](charts/monthly_orders.png)
+
+![Category share](charts/category_share.png)
+
+![City share](charts/city_share.png)
+
 ## Proposed solution
 1. **Swiggy One / subscription push:** Convert frequent users to members so they order more often.
 2. **Combo and add-on offers:** Increase average order value with meal combos, desserts and beverages.
